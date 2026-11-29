@@ -1,0 +1,14 @@
+{
+  "name": "pinata-wey",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Piñata Wey · website, WhatsApp ordering funnel and Piñat-IA ordering assistant",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "openai": "^7.65.0"
+  }
+}

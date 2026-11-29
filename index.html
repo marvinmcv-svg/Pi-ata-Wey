@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="es-BO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Piñata Wey · Sin piñata no hay celebración · Tacos y comida mexicana en Santa Cruz</title>
+  <meta name="description" content="Restaurante y bar mexicano en Equipetrol, Santa Cruz de la Sierra. Tacos auténticos desde Bs 14, taco pizza, tortas del Chavo, burritos y nachos supremos. Delivery, para llevar, reservas y cumpleaños.">
+  <meta name="theme-color" content="#db2a7d">
+  <link rel="canonical" href="https://pinatawey.vercel.app/">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="Piñata Wey">
+  <meta property="og:title" content="Piñata Wey · ¡Vamos a romperla! 🌮">
+  <meta property="og:description" content="Tacos auténticos, taco pizza, tortas del Chavo y mucha fiesta en Equipetrol, Santa Cruz. Pedí por WhatsApp o reservá tu mesa.">
+  <meta property="og:image" content="https://pinatawey.vercel.app/assets/brand/pinatawey-logo-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:locale" content="es_BO">
+  <meta property="og:url" content="https://pinatawey.vercel.app/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Piñata Wey · ¡Vamos a romperla! 🌮">
+  <meta name="twitter:image" content="https://pinatawey.vercel.app/assets/brand/pinatawey-logo-share.jpg">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero/platter-2.webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Piñata Wey",
+    "slogan": "Sin piñata no hay celebración",
+    "servesCuisine": ["Mexicana", "Tacos"],
+    "priceRange": "Bs 12 – Bs 69",
+    "image": "https://pinatawey.vercel.app/assets/brand/pinatawey-logo-share.jpg",
+    "telephone": "+59178000428",
+    "acceptsReservations": "True",
+    "address": { "@type": "PostalAddress", "streetAddress": "Calle Las Azucenas #123, Barrio Equipetrol", "addressLocality": "Santa Cruz de la Sierra", "addressCountry": "BO" },
+    "geo": { "@type": "GeoCoordinates", "latitude": -17.76377459, "longitude": -63.19861496 },
+    "hasMap": "https://maps.app.goo.gl/zZutWVSNmRNYbNHJ9",
+    "sameAs": ["https://www.instagram.com/pinatawey/", "https://pinatawey.com/"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Friday", "Saturday"], "opens": "11:00", "closes": "15:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday"], "opens": "18:00", "closes": "23:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "18:00", "closes": "23:59" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "17:00", "closes": "23:59" }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-label="Novedades">
+  <div class="ticker__track" id="ticker"></div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <div class="hdr__row hdr__row--desk">
+      <a class="brand" href="#top" aria-label="Piñata Wey, inicio">
+        <img src="assets/img/logo-160.webp" alt="" width="44" height="44">
+        <span class="brand__name">Piñata Wey</span>
+      </a>
+      <nav class="pillnav" aria-label="Principal">
+        <ul>
+          <li><a href="#favoritos">Favoritos</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#fiesta">Cumples</a></li>
+          <li><a href="#pedido">Pedir</a></li>
+          <li><a href="#local">Local</a></li>
+          <li><a href="#historia">Wey</a></li>
+          <li><button class="ai" data-open-chat type="button">Piñat-IA ✨</button></li>
+        </ul>
+      </nav>
+      <div class="hdr__right">
+        <a class="openpill" href="#local" data-openpill><span class="dot dot--off"></span><span>…</span></a>
+        <button class="icobtn" type="button" data-open-chat aria-label="Ayuda: abrir el asistente">
+          <span class="icobtn__c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg></span>
+          <span class="icobtn__l">Ayuda</span>
+        </button>
+        <button class="icobtn" type="button" data-open-cart aria-label="Ver mi pedido">
+          <span class="icobtn__c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg></span>
+          <span class="icobtn__l">Pedido</span>
+          <span class="badge" data-count hidden>0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hdr__mobile">
+      <div class="hdr__m1">
+        <a class="brand" href="#top" aria-label="Piñata Wey, inicio">
+          <img src="assets/img/logo-160.webp" alt="" width="44" height="44">
+          <span class="brand__name">Piñata Wey</span>
+        </a>
+      </div>
+      <div class="hdr__m2">
+        <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="mpanel">
+          <span class="icobtn__c"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          Menú
+        </button>
+        <a class="startpill" href="#pedido" data-start>Empezar pedido</a>
+        <div class="hdr__micons">
+          <button class="icobtn icobtn--help" type="button" data-open-chat aria-label="Ayuda: abrir el asistente">
+            <span class="icobtn__c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg></span>
+          </button>
+          <button class="icobtn" type="button" data-open-cart aria-label="Ver mi pedido">
+            <span class="icobtn__c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg></span>
+            <span class="badge" data-count hidden>0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="mpanel" id="mpanel" role="dialog" aria-modal="true" aria-label="Menú" hidden>
+  <button class="mpanel__close" type="button" data-close-mpanel aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a href="#favoritos" data-close-mpanel>Favoritos</a>
+  <a href="#menu" data-close-mpanel>Menú</a>
+  <a href="#fiesta" data-close-mpanel>Cumples y reservas</a>
+  <a href="#pedido" data-close-mpanel>Pedir</a>
+  <a href="#local" data-close-mpanel>Local y horarios</a>
+  <a href="#historia" data-close-mpanel>Piñata Wey</a>
+  <button class="mlink" type="button" data-open-chat data-close-mpanel>Piñat-IA ✨</button>
+  <a class="btn btn--accent btn--lg" href="#pedido" data-close-mpanel>Pedir por WhatsApp →</a>
+</div>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top" aria-roledescription="carousel" aria-label="Lo mejor de Piñata Wey">
+    <h1 class="sr-only">Piñata Wey · restaurante y bar de comida mexicana en Equipetrol, Santa Cruz de la Sierra</h1>
+
+    <!-- 1 · Tacos auténticos (OLA: Bs 14) -->
+    <article class="slide slide--red grain is-active" data-tone="dark" aria-roledescription="slide" aria-label="1 de 5: Tacos auténticos mexicanos">
+      <div class="slide__bg"></div>
+      <div class="wrap slide__in">
+        <div class="slide__copy">
+          <span class="kicker">La estrella de la casa</span>
+          <h2 class="slide__title">Tacos<span>auténticos</span></h2>
+          <div class="lockup">
+            <span class="lockup__cur">Bs</span><span class="lockup__num">14</span>
+            <span class="lockup__desc">Cada taco, en tortilla de maíz o trigo, con 7 guisos para elegir y dos salsas aparte.</span>
+          </div>
+          <div class="ctas">
+            <button class="btn btn--accent btn--lg" type="button" data-add="taco-autentico">Agregar al pedido</button>
+            <a class="btn btn--ghost btn--lg" href="#menu" data-tab="tacos">Ver todos los tacos</a>
+          </div>
+        </div>
+        <div class="slide__media">
+          <img class="photo" src="assets/hero/platter-2.webp" alt="Mesa de Piñata Wey con tacos, quesadilla, nachos y salsas" width="1000" height="1327" fetchpriority="high">
+          <div class="sticker" aria-hidden="true">
+            <svg viewBox="0 0 136 136"><defs><path id="circ" d="M68,68 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#circ">SIN PIÑATA NO HAY CELEBRACIÓN · VAMOS A ROMPERLA ·</textPath></text></svg>
+            <b>¡Wey!<small>EQUIPETROL</small></b>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2 · Taco Pizza (OLA: Bs 55) -->
+    <article class="slide slide--cream" data-tone="light" aria-roledescription="slide" aria-label="2 de 5: Taco Pizza" inert>
+      <div class="slide__bg"></div>
+      <div class="wrap slide__in">
+        <div class="slide__copy">
+          <span class="kicker">Solo en Piñata Wey</span>
+          <h2 class="slide__title">Taco<span>Pizza</span></h2>
+          <div class="lockup">
+            <span class="lockup__cur">Bs</span><span class="lockup__num">55</span>
+            <span class="lockup__desc">Tortilla de trigo, mix de quesos y tu favorita: carne asada, pastor o cochinitas. Con papas fritas.</span>
+          </div>
+          <div class="ctas">
+            <button class="btn btn--lg" type="button" data-add="tp-asada">Agregar al pedido</button>
+            <a class="btn btn--outline btn--lg" href="#menu" data-tab="tacopizza">Ver las 3</a>
+          </div>
+        </div>
+        <div class="slide__media">
+          <img class="photo photo--fade" src="assets/img/menu/la-de-carne-asada.webp" alt="Taco Pizza de carne asada con papas fritas" width="600" height="600" loading="lazy">
+        </div>
+      </div>
+    </article>
+
+    <!-- 3 · Nachos Supremos + reel "No solo mires" (OLA: Bs 65 · IG DbzeaV-i3xn) -->
+    <article class="slide slide--wine" data-tone="dark" aria-roledescription="slide" aria-label="3 de 5: Nachos Supremos" inert>
+      <div class="slide__bg"><img src="assets/hero/no-solo-mires-hd.webp" alt="" width="576" height="1024" loading="lazy"></div>
+      <div class="wrap slide__in">
+        <div class="slide__copy">
+          <span class="kicker">Pica y comparte</span>
+          <h2 class="slide__title">Nachos<span>Supremos</span></h2>
+          <div class="lockup">
+            <span class="lockup__cur">Bs</span><span class="lockup__num">65</span>
+            <span class="lockup__desc">Bañados con chile con carne, guacamole, crema agria, pico de gallo, mozzarella y cheddar. ¿Media porción? Bs 40.</span>
+          </div>
+          <div class="ctas">
+            <button class="btn btn--accent btn--lg" type="button" data-add="nachos-supremos">Agregar al pedido</button>
+            <a class="btn btn--ghost btn--lg" href="#menu" data-tab="picar">Para picar</a>
+          </div>
+        </div>
+        <div class="slide__media">
+          <div class="reelcard"><video data-src="assets/hero/no-solo-mires-hd.mp4" poster="assets/hero/no-solo-mires-hd.webp" muted playsinline loop preload="none" aria-label="Reel de Piñata Wey: No solo mires"></video></div>
+          <div class="blob" style="left:8%;bottom:12%">No solo mires…<br>¡Probalo!</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4 · Cumple (SITE /cumple + IG Db327KlCreJ) -->
+    <article class="slide slide--teal grain" data-tone="light" aria-roledescription="slide" aria-label="4 de 5: Festejá tu cumple" inert>
+      <div class="slide__bg"></div>
+      <div class="wrap slide__in">
+        <div class="slide__copy">
+          <span class="kicker">¿Cumpleaños a la vista?</span>
+          <h2 class="slide__title">Festejá<span>tu cumple</span></h2>
+          <div class="lockup">
+            <span class="lockup__num lockup__num--word">🎉</span>
+            <span class="lockup__desc">Buena comida, música y todo el ambiente para pasarla increíble. Pedí tus sorpresas de cumple por WhatsApp.</span>
+          </div>
+          <div class="ctas">
+            <a class="btn btn--dark btn--lg" data-wa-cumple href="https://wa.me/59178000428?text=Quiero%20mis%20sorpresas%20para%20mi%20cumple" target="_blank" rel="noopener">Quiero mis sorpresas</a>
+            <a class="btn btn--outline btn--lg" href="#fiesta" style="--fg:var(--wine);box-shadow:inset 0 0 0 2px var(--wine)">Reservar mesa</a>
+          </div>
+        </div>
+        <div class="slide__media">
+          <div class="framed"><img src="assets/hero/platter-0.webp" alt="Cliente con sombrero mexicano frente a una mesa llena en Piñata Wey" width="1000" height="1327" loading="lazy"></div>
+          <div class="blob" style="right:6%;top:6%;transform:rotate(8deg)">¡Vamos a<br>romperla!</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5 · Torta Piñata (OLA: Bs 55) -->
+    <article class="slide slide--purple grain" data-tone="dark" aria-roledescription="slide" aria-label="5 de 5: Torta Piñata" inert>
+      <div class="slide__bg"></div>
+      <div class="wrap slide__in">
+        <div class="slide__copy">
+          <span class="kicker">Tortas del Chavo</span>
+          <h2 class="slide__title">Torta<span>Piñata</span></h2>
+          <div class="lockup">
+            <span class="lockup__cur">Bs</span><span class="lockup__num">55</span>
+            <span class="lockup__desc">Pan de la casa, carne o pollo, guacamole, chili con carne, nachos, huevo y queso. Con papas o nachos.</span>
+          </div>
+          <div class="ctas">
+            <button class="btn btn--accent btn--lg" type="button" data-add="torta-pinata">Agregar al pedido</button>
+            <a class="btn btn--ghost btn--lg" href="#menu" data-tab="tortas">Ver tortas</a>
+          </div>
+        </div>
+        <div class="slide__media">
+          <div class="framed"><img src="assets/img/menu/torta-pinata.webp" alt="Torta Piñata" width="600" height="600" loading="lazy"></div>
+          <div class="blob" style="left:4%;bottom:8%">¿Carne<br>o pollo?</div>
+        </div>
+      </div>
+    </article>
+
+    <div class="hero__ctrl">
+      <div class="wrap">
+        <div class="dots" role="tablist" aria-label="Elegí un banner"></div>
+        <p class="terms">Precios del menú digital · en el local, para llevar o delivery</p>
+      </div>
+    </div>
+
+    <aside class="qrcard" id="qrcard" aria-label="Pedí por WhatsApp">
+      <button type="button" aria-label="Ocultar código QR">✕</button>
+      <img src="assets/brand/qr-whatsapp.svg" alt="Código QR para pedir por WhatsApp" width="104" height="104">
+      ¡Pedí por WhatsApp!
+    </aside>
+    <div class="picado" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ ORDER BOX ============ -->
+  <div class="orderbox-anchor">
+    <form class="orderbox" id="orderbox" aria-label="¿Cómo querés tu pedido?">
+      <h2>¿Cómo querés tu pedido?</h2>
+      <div class="seg" role="group" aria-label="Tipo de servicio">
+        <button type="button" data-intent="delivery" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 17h7M14 6h3l3 6v5M4 12h9l1 5"/></svg>Delivery</button>
+        <button type="button" data-intent="pickup" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></svg>Para llevar</button>
+        <button type="button" data-intent="reserva" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Reservar</button>
+      </div>
+      <button class="btn btn--dark btn--block" type="submit">Empezar →</button>
+      <p class="status" data-statusline><span class="dot dot--off"></span><span>…</span></p>
+    </form>
+  </div>
+
+  <!-- ============ FAVORITOS ============ -->
+  <section class="rail-sec" id="favoritos" aria-labelledby="fav-title">
+    <h2 class="rail-title reveal" id="fav-title">Descubrí los <span>favoritos</span></h2>
+    <div class="railbox">
+      <button class="rail-arrow rail-arrow--l" type="button" aria-label="Anterior" data-rail="-1" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div class="rail" id="favrail"></div>
+      <button class="rail-arrow rail-arrow--r" type="button" aria-label="Siguiente" data-rail="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <a class="morelink" href="#menu">Ver el menú completo ↓</a>
+  </section>
+
+  <!-- ============ PROOF ============ -->
+  <section class="proof" aria-label="Lo que dicen de nosotros">
+    <div class="wrap proof__grid" id="proof"></div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="section section--cream" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="head head--row reveal">
+        <div>
+          <p class="eyebrow">El menú</p>
+          <h2 class="display" id="menu-title">Elegí, <span class="hl">armá</span> y rompela</h2>
+          <p class="sub">Tortillas de maíz o trigo, guisos de la casa y salsas que pican lo justo. Tocá <b>+</b> y lo sumamos a tu pedido.</p>
+        </div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Categorías del menú" id="tabs"></div>
+      <ul class="menu-list clamped" id="menulist" role="tabpanel" aria-live="polite"></ul>
+      <button class="btn btn--outline menu-more" type="button" id="menumore">Ver todo ↓</button>
+      <div class="addons" id="addons"></div>
+      <p class="allergen">Precios en bolivianos según el menú digital de Piñata Wey. No contamos con información de alérgenos: consultalo con el local antes de pedir.</p>
+    </div>
+  </section>
+
+  <!-- ============ FIESTA: CUMPLES + RESERVAS ============ -->
+  <section class="section section--wine" id="fiesta" aria-labelledby="fiesta-title">
+    <div class="confetti" aria-hidden="true" id="confetti"></div>
+    <div class="wrap" style="position:relative;z-index:1">
+      <div class="fiesta__grid">
+        <div class="reveal">
+          <p class="eyebrow">Cumples y reservas</p>
+          <h2 class="display" id="fiesta-title">¿Cumpleaños a la <span class="hl">vista?</span></h2>
+          <p class="sub">Entonces ya sabés dónde festejarlo. Vení a Piñata Wey a celebrar con buena comida, música y todo el ambiente para pasarla increíble.</p>
+          <ul class="fiesta__list">
+            <li>Reservá en el salón con aire acondicionado o en la terraza.</li>
+            <li>Pedí tus sorpresas de cumple por WhatsApp.</li>
+            <li>Traé a la banda: hay nachos para compartir y tacos para todos.</li>
+          </ul>
+          <div class="ctas">
+            <a class="btn btn--accent btn--lg" href="https://wa.me/59178000428?text=Quiero%20mis%20sorpresas%20para%20mi%20cumple" target="_blank" rel="noopener">🎂 Quiero mis sorpresas</a>
+            <button class="btn btn--ghost btn--lg" type="button" data-funnel="reserva">Reservar por WhatsApp</button>
+          </div>
+        </div>
+        <div class="fiesta__video reveal">
+          <div class="reelcard"><video data-src="assets/video/cumple.mp4" poster="assets/video/cumple.webp" muted playsinline loop preload="none" aria-label="Reel: cumpleaños en Piñata Wey"></video></div>
+          <div class="blob">Porque un cumple<br>sin celebración…<br>¡no cuenta! 😎</div>
+        </div>
+      </div>
+      <div class="spaces" id="spaces"></div>
+    </div>
+  </section>
+
+  <!-- ============ REELS ============ -->
+  <section class="section section--red" id="reels" aria-labelledby="reels-title" style="padding-bottom:clamp(60px,8vw,110px)">
+    <div class="wrap">
+      <div class="head head--row reveal">
+        <div>
+          <p class="eyebrow">En vivo desde Equipetrol</p>
+          <h2 class="display" id="reels-title">Así se vive <span class="hl">Piñata Wey</span></h2>
+        </div>
+        <div class="navbtns">
+          <button class="navbtn" type="button" data-reels="-1" aria-label="Reels anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button class="navbtn" type="button" data-reels="1" aria-label="Más reels"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="reels" id="reelrail"></div>
+  </section>
+
+  <!-- ============ FUNNEL ============ -->
+  <section class="section section--wine" id="pedido" aria-labelledby="funnel-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Pedí en 4 pasos</p>
+        <h2 class="display" id="funnel-title">De antojo a <span class="hl">WhatsApp</span> en un toque</h2>
+        <p class="sub">Armá tu pedido acá y te lo mandamos listo al WhatsApp de Piñata Wey. Vos solo apretás enviar.</p>
+      </div>
+      <div class="funnel__grid">
+        <form id="funnel" novalidate>
+          <ol class="steps" id="steps">
+            <li class="on"><b>1</b>¿Qué necesitás?</li>
+            <li><b>2</b>Detalles</li>
+            <li><b>3</b>Tus datos</li>
+            <li><b>4</b>Enviar</li>
+          </ol>
+
+          <div class="fstep on" data-step="1">
+            <h3>¿Qué necesitás?</h3>
+            <div class="opts">
+              <button class="opt" type="button" data-need="delivery" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 17h7M14 6h3l3 6v5M4 12h9l1 5"/></svg><div><b>Delivery</b><span>Te lo llevamos a casa</span></div></button>
+              <button class="opt" type="button" data-need="pickup" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></svg><div><b>Para llevar</b><span>Lo recogés en Equipetrol</span></div></button>
+              <button class="opt" type="button" data-need="reserva" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><b>Reserva o cumple</b><span>Salón con AC o terraza</span></div></button>
+              <button class="opt" type="button" data-need="consulta" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg><div><b>Una consulta</b><span>Preguntá lo que quieras</span></div></button>
+            </div>
+          </div>
+
+          <div class="fstep" data-step="2">
+            <div data-only="order">
+              <h3>Tu pedido</h3>
+              <div class="mini" id="minicart"></div>
+              <div class="field" style="margin-top:16px"><span>Sumá algo rápido</span></div>
+              <div class="picker" id="picker"></div>
+            </div>
+            <div data-only="reserva">
+              <h3>Tu reserva</h3>
+              <div class="fgrid">
+                <div class="field"><label for="f-date">Fecha</label><input class="input" id="f-date" type="date"></div>
+                <div class="field"><label for="f-guests">Personas</label><input class="input" id="f-guests" type="number" min="1" max="80" value="4"></div>
+                <div class="field"><label for="f-space">Espacio</label><select class="input" id="f-space"><option>Salón con aire acondicionado</option><option>Terraza</option><option>Me da igual</option></select></div>
+                <div class="field"><label for="f-occasion">Ocasión</label><select class="input" id="f-occasion"><option>Cumpleaños 🎂</option><option>Salida con amigos</option><option>Cena</option><option>Trabajo / grupo</option><option>Otra</option></select></div>
+              </div>
+            </div>
+            <div data-only="consulta">
+              <h3>Tu consulta</h3>
+              <div class="field"><label for="f-question">¿Qué querés saber?</label><textarea class="input" id="f-question" placeholder="Ej.: ¿tienen opciones vegetarianas?"></textarea></div>
+              <button class="btn btn--ghost btn--sm" type="button" data-open-chat style="margin-top:14px">O preguntale a Piñat-IA ✨</button>
+            </div>
+          </div>
+
+          <div class="fstep" data-step="3">
+            <h3>Tus datos</h3>
+            <div class="fgrid">
+              <div class="field"><label for="f-name">Nombre</label><input class="input" id="f-name" autocomplete="given-name" required></div>
+              <div class="field"><label for="f-phone">Tu WhatsApp</label><input class="input" id="f-phone" inputmode="tel" autocomplete="tel" placeholder="7XXXXXXX" required></div>
+              <div class="field full" data-only="delivery"><label for="f-address">Dirección</label><input class="input" id="f-address" autocomplete="street-address" placeholder="Calle, número, barrio"></div>
+              <div class="field full" data-only="delivery"><label for="f-ref">Referencia</label><input class="input" id="f-ref" placeholder="Ej.: portón negro, frente al súper"></div>
+              <div class="field full" data-only="order"><span>¿Para cuándo?</span>
+                <div class="timechips" id="timechips"><button type="button" data-when="asap" aria-pressed="true">Lo antes posible</button><button type="button" data-when="later" aria-pressed="false">Programar</button><input class="input" id="f-time" type="time" hidden style="max-width:150px;min-height:42px"></div>
+              </div>
+              <div class="field full"><label for="f-note">Nota (opcional)</label><input class="input" id="f-note" placeholder="Sin cebolla, extra salsa, etc."></div>
+            </div>
+            <p class="err" id="ferr" role="alert"></p>
+          </div>
+
+          <div class="fstep" data-step="4">
+            <h3>Revisá y enviá</h3>
+            <div class="review" id="review"></div>
+            <p class="err" id="ferr2" role="alert"></p>
+            <div id="fsuccess"></div>
+          </div>
+
+          <div class="fnav">
+            <button class="btn btn--ghost" type="button" id="fback" hidden>← Atrás</button>
+            <button class="btn btn--accent" type="button" id="fnext" style="margin-left:auto">Siguiente →</button>
+          </div>
+        </form>
+
+        <div class="phone" aria-hidden="true">
+          <div class="phone__scr">
+            <div class="phone__bar"><img src="assets/img/logo-160.webp" alt="" width="36" height="36"><div><b>Piñata Wey</b><span>en línea</span></div></div>
+            <div class="phone__chat">
+              <div class="bub bub--in">¡Hola! 🌮 Bienvenid@ a Piñata Wey. ¿Qué se te antoja hoy?</div>
+              <div class="bub bub--out" id="wapreview">Hola Piñata Wey 👋</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCAL ============ -->
+  <section class="section section--cream" id="local" aria-labelledby="local-title">
+    <div class="wrap">
+      <div class="head head--row reveal">
+        <div>
+          <p class="eyebrow">Local y horarios</p>
+          <h2 class="display" id="local-title">Te esperamos en <span class="hl">Equipetrol</span></h2>
+        </div>
+        <span class="nowpill" id="nowpill"><span class="dot dot--off"></span>…</span>
+      </div>
+      <div class="loc">
+        <div class="loc__card reveal" id="loccard"></div>
+        <a class="mapcard reveal" href="https://maps.app.goo.gl/zZutWVSNmRNYbNHJ9" target="_blank" rel="noopener">
+          <img src="assets/img/terraza.webp" alt="" width="1400" height="788" loading="lazy">
+          <span class="eyebrow">Calle Las Azucenas #123</span>
+          <b>Cómo llegar ↗</b>
+          <span>Barrio Equipetrol · Santa Cruz de la Sierra</span>
+        </a>
+      </div>
+      <div class="deliveryband reveal">
+        <span><b>Delivery y para llevar</b><br>Pedí por WhatsApp al 7603-0200. El menú digital indica entrega gratuita.</span>
+        <a class="btn btn--dark" href="#pedido" data-funnel="delivery">Pedir delivery →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="section section--wine story" id="historia" aria-labelledby="story-title">
+    <div class="wrap story__grid">
+      <div class="story__vid reveal"><video data-src="assets/video/comentario-200.mp4" poster="assets/video/comentario-200.webp" muted playsinline loop preload="none" aria-label="Reel: la banda en Piñata Wey"></video></div>
+      <div class="reveal" id="story"></div>
+    </div>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="section section--paper" id="instagram" aria-labelledby="ig-title">
+    <div class="wrap">
+      <div class="head head--row reveal">
+        <div>
+          <p class="eyebrow">@pinatawey · 11.8K seguidores</p>
+          <h2 class="display" id="ig-title">Seguinos en <span class="hl">Instagram</span></h2>
+        </div>
+        <a class="btn btn--lg" href="https://www.instagram.com/pinatawey/" target="_blank" rel="noopener">Seguir a @pinatawey ↗</a>
+      </div>
+      <div class="feed reveal" id="feed"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="picado picado--cream" aria-hidden="true"></div>
+  <div class="foot__main wrap">
+    <p class="foot__bye">¡Nos vemos en<br>Piñata Wey!</p>
+    <button class="btn btn--lg" type="button" data-open-chat>Ayuda ›</button>
+    <div class="foot__groups" id="footgroups">
+      <details><summary>Menú</summary><ul>
+        <li><a href="#menu" data-tab="tacos">Tacos</a></li><li><a href="#menu" data-tab="tacopizza">Taco Pizza</a></li>
+        <li><a href="#menu" data-tab="tortas">Tortas del Chavo</a></li><li><a href="#menu" data-tab="burritos">Burritos</a></li><li><a href="#menu" data-tab="picar">Pica y comparte</a></li></ul></details>
+      <details><summary>Festejos</summary><ul>
+        <li><a href="#fiesta">Cumpleaños</a></li><li><a href="https://pinatawey.com/reserva-salon-5225" target="_blank" rel="noopener">Reservar salón</a></li><li><a href="https://pinatawey.com/reserva-terraza-8271" target="_blank" rel="noopener">Reservar terraza</a></li></ul></details>
+      <details><summary>Pedidos</summary><ul>
+        <li><a href="#pedido" data-funnel="delivery">Delivery</a></li><li><a href="#pedido" data-funnel="pickup">Para llevar</a></li><li><button type="button" data-open-chat>Piñat-IA ✨</button></li><li><button type="button" data-open-cart>Mi pedido</button></li></ul></details>
+      <details><summary>Local</summary><ul>
+        <li><a href="#local">Horarios</a></li><li><a href="https://maps.app.goo.gl/zZutWVSNmRNYbNHJ9" target="_blank" rel="noopener">Cómo llegar ↗</a></li><li><a href="https://wa.me/59178000428" target="_blank" rel="noopener">WhatsApp 7800-0428</a></li></ul></details>
+      <details><summary>Piñata Wey</summary><ul>
+        <li><a href="#historia">Nosotros</a></li><li><a href="#reels">Reels</a></li><li><a href="https://www.instagram.com/pinatawey/" target="_blank" rel="noopener">Instagram ↗</a></li></ul></details>
+    </div>
+    <p class="foot__meta" id="foothours">Santa Cruz de la Sierra, Bolivia · © <span id="year">2026</span> Piñata Wey</p>
+  </div>
+  <div class="foot__bar">
+    <div class="wrap">
+      <a class="l" href="tel:+59178000428">Bolivia · WhatsApp 7800-0428</a>
+      <a class="brand" href="#top" aria-label="Volver arriba"><img src="assets/img/logo-160.webp" alt="" width="44" height="44" loading="lazy"><span class="brand__name">Piñata Wey</span></a>
+      <div class="r">
+        <a href="https://www.instagram.com/pinatawey/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://wa.me/59176030200" target="_blank" rel="noopener" aria-label="WhatsApp pedidos"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+        <a href="tel:+59176030200" aria-label="Llamar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+  <div class="drawer__head"><h2 id="cart-title">Tu pedido</h2><button class="xbtn" type="button" data-close-cart aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="drawer__body" id="cartbody"></div>
+  <div class="drawer__foot"><div class="total"><span>Total</span><b id="carttotal">Bs 0</b></div><button class="btn btn--block btn--lg" type="button" id="cartgo">Continuar pedido →</button></div>
+</aside>
+
+<!-- ============ OPTIONS MODAL ============ -->
+<div class="modal" id="optmodal" role="dialog" aria-modal="true" aria-labelledby="opt-title" aria-hidden="true">
+  <div class="modal__box">
+    <h3 id="opt-title"></h3><p id="opt-desc" style="margin:0;opacity:.75;font-size:.92rem"></p>
+    <div id="opt-groups"></div>
+    <div class="modal__foot"><button class="btn btn--outline" type="button" data-close-opt>Cancelar</button><button class="btn" type="button" id="opt-ok" style="flex:1">Agregar</button></div>
+  </div>
+</div>
+
+<!-- ============ ASSISTANT ============ -->
+<button class="aifab" type="button" id="aifab" data-open-chat aria-label="Abrir Piñat-IA, el asistente de pedidos">
+  <img src="assets/img/logo-160.webp" alt="" width="46" height="46">
+  <span><b>Piñat-IA</b><small><span class="dot"></span>¿Te ayudo a pedir?</small></span>
+</button>
+<section class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chat-title" aria-hidden="true">
+  <div class="chat__head">
+    <img src="assets/img/logo-160.webp" alt="" width="42" height="42">
+    <div><b id="chat-title">Piñat-IA</b><small><span class="dot"></span>Asistente de pedidos</small></div>
+    <button class="xbtn" type="button" data-close-chat aria-label="Cerrar chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="chat__log" id="chatlog" aria-live="polite"></div>
+  <div class="chat__foot">
+    <form class="chat__form" id="chatform">
+      <input id="chatinput" autocomplete="off" placeholder="Escribí tu antojo…" aria-label="Mensaje para Piñat-IA" maxlength="600">
+      <button class="micbtn" type="button" id="micbtn" data-state="idle" aria-label="Hablar" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <button class="sendbtn" type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button>
+    </form>
+    <div class="voicebar" id="voicebar" hidden>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg><span id="voicestatus">Tocá el micro y hablá</span></span>
+      <label class="switch"><input type="checkbox" id="handsfree"> Manos libres</label>
+    </div>
+    <p class="disclaimer">Piñat-IA es una IA y puede equivocarse. Confirmá tu pedido por WhatsApp.</p>
+  </div>
+</section>
+
+<!-- ============ MOBILE BAR ============ -->
+<nav class="mbar hide" id="mbar" aria-label="Acciones rápidas">
+  <button class="mbar__ai" type="button" data-open-chat aria-label="Abrir Piñat-IA"><img src="assets/img/logo-160.webp" alt="" width="46" height="46"></button>
+  <button class="mbar__cart" type="button" data-open-cart aria-label="Ver mi pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span id="mbarcart">0</span></button>
+  <a class="btn btn--accent" href="#pedido" data-start>Pedir por WhatsApp →</a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

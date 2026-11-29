@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#db2a7d">
+<title>Seguí tu pedido · Piñata Wey</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700;9..40,800&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+:root{--red:#db2a7d;--deep:#8e1450;--wine:#0b2240;--cream:#f7eada;--cream2:#ecd8bd;--paper:#fffaf3;--mustard:#efde00;--teal:#52b19e;--wa:#25d366}
+*{box-sizing:border-box}body{margin:0;font:400 17px/1.55 "DM Sans",system-ui,sans-serif;background:var(--cream);color:#1a1430;-webkit-font-smoothing:antialiased}
+a{color:inherit}.top{background:var(--red);color:var(--cream);padding:28px 20px 90px;text-align:center}
+.brand{display:inline-flex;gap:10px;align-items:center;text-decoration:none;font-family:"Lilita One";font-size:1.4rem}.brand img{width:42px;height:42px;border-radius:12px;box-shadow:0 0 0 2px var(--cream)}
+h1{font-family:"Lilita One";font-weight:400;font-size:clamp(2.4rem,9vw,4rem);line-height:.95;margin:26px 0 8px}.sub{opacity:.9;margin:0}
+.picado{height:38px;margin-top:-38px;position:relative;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='184' height='38'%3E%3Cpath d='M2 2h40L22 34z' fill='%23efde00'/%3E%3Cpath d='M48 2h40L68 34z' fill='%2352b19e'/%3E%3Cpath d='M94 2h40l-20 32z' fill='%238839c3'/%3E%3Cpath d='M140 2h40l-20 32z' fill='%23f7eada'/%3E%3C/svg%3E") 0 0/184px 38px repeat-x}
+.card{max-width:560px;margin:-40px auto 40px;background:var(--paper);border-radius:26px;padding:26px;box-shadow:0 30px 60px -20px rgba(11,34,64,.45);position:relative}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.code{font-family:"Lilita One";font-size:1.8rem;color:var(--wine)}
+.pill{padding:6px 12px;border-radius:999px;font-weight:800;font-size:.8rem;background:var(--cream);color:var(--deep)}
+ol{list-style:none;padding:0;margin:22px 0}li{display:flex;gap:14px;align-items:flex-start;padding:0 0 18px;position:relative;opacity:.45}
+li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--cream2);flex:none;margin-top:3px}li.done{opacity:1}li.done::before{background:var(--teal)}
+li.cur{opacity:1}li.cur::before{background:var(--red);box-shadow:0 0 0 0 rgba(219,42,125,.5);animation:p 1.6s infinite}li small{display:block;opacity:.7}
+@keyframes p{70%{box-shadow:0 0 0 10px rgba(219,42,125,0)}100%{box-shadow:0 0 0 0 rgba(219,42,125,0)}}
+.items{border-top:2px dashed var(--cream2);padding-top:14px}.items div{display:flex;justify-content:space-between;padding:4px 0}
+.tot{font-weight:800;border-top:2px dashed var(--cream2);margin-top:10px;padding-top:10px}
+.btn{display:flex;justify-content:center;align-items:center;min-height:52px;border-radius:999px;font-weight:800;text-decoration:none;margin-top:18px;background:var(--wa);color:#062d16}
+.btn--alt{background:var(--wine);color:var(--cream)}.cancel{background:#ffe0e0;color:#9b1c1c;border-radius:16px;padding:14px;margin-top:14px}
+@media (prefers-reduced-motion:reduce){li.cur::before{animation:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/img/logo-160.webp" alt="" width="42" height="42">Piñata Wey</a>
+  <h1 id="h">Buscando tu pedido…</h1>
+  <p class="sub" id="s">Seguí tu pedido en vivo</p>
+</header>
+<div class="picado" aria-hidden="true"></div>
+<main class="card" id="card" aria-live="polite"><p>Cargando…</p></main>
+<script src="/js/config.js"></script>
+<script>
+(function () {
+  "use strict";
+  var CFG = window.PINATA_CONFIG || {};
+  var WA = "59176030200";
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var HEAD = { new: ["¡Recibimos tu pedido!", "En un ratito lo confirmamos 🪅"], confirmed: ["¡Pedido confirmado!", "Ya está en la cola de la cocina"], preparing: ["Armando tus tacos 🌮", "Manos a la tortilla"], cooking: ["En la plancha 🔥", "Ya casi"], ready: ["¡Listo!", "Tu pedido está listo"], out_for_delivery: ["En camino 🛵", "Ya sale hacia tu casa"], delivered: ["¡Buen provecho! 🎉", "Gracias por romperla con nosotros"], cancelled: ["Pedido cancelado", "Escribinos si necesitás ayuda"] };
+  var STEPS = { delivery: ["new", "confirmed", "preparing", "cooking", "ready", "out_for_delivery", "delivered"], pickup: ["new", "confirmed", "preparing", "cooking", "ready", "delivered"] };
+  var LABEL = { new: "Recibido", confirmed: "Confirmado", preparing: "Preparando", cooking: "En la plancha", ready: "Listo", out_for_delivery: "En camino", delivered: "Entregado" };
+  var t = new URLSearchParams(location.search).get("t") || "";
+  var timer = null;
+  function notFound() {
+    document.getElementById("h").textContent = "No encontramos ese pedido";
+    document.getElementById("s").textContent = "Revisá el link o escribinos";
+    document.getElementById("card").innerHTML = '<p>Puede que el link esté incompleto o que el seguimiento en línea todavía no esté activo.</p><a class="btn" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">Escribir a Piñata Wey</a><a class="btn btn--alt" href="/">Volver al inicio</a>';
+  }
+  function hhmm(iso) { try { return new Date(iso).toLocaleTimeString("es-BO", { hour: "2-digit", minute: "2-digit", timeZone: "America/La_Paz" }); } catch (e) { return ""; } }
+  function render(o) {
+    var h = HEAD[o.status] || HEAD.new;
+    document.getElementById("h").textContent = h[0]; document.getElementById("s").textContent = h[1];
+    var steps = STEPS[o.service] || STEPS.delivery, cur = steps.indexOf(o.status), at = {};
+    (o.events || []).forEach(function (e) { at[e.status] = e.at; });
+    var html = '<div class="row"><span class="code">' + esc(o.code) + '</span><span class="pill">' + (o.service === "pickup" ? "Para llevar" : "Delivery") + (o.order_no ? " · #" + esc(o.order_no) : "") + "</span></div>";
+    if (o.status === "cancelled") html += '<div class="cancel"><b>Cancelado.</b> ' + esc(o.cancel_reason || "") + "</div>";
+    else html += "<ol>" + steps.map(function (s, i) { var cls = i < cur ? "done" : i === cur ? "cur" : ""; return '<li class="' + cls + '"><div><b>' + LABEL[s] + "</b>" + (at[s] ? "<small>" + hhmm(at[s]) + "</small>" : "") + "</div></li>"; }).join("") + "</ol>";
+    if (o.store && o.store.prep_minutes && ["new", "confirmed", "preparing", "cooking"].indexOf(o.status) >= 0) {
+      var base = new Date(o.created_at).getTime() + o.store.prep_minutes * 60000;
+      html += "<p><b>Listo aprox. a las " + hhmm(new Date(base).toISOString()) + "</b></p>";
+    }
+    html += '<div class="items">' + (o.items || []).map(function (i) { return "<div><span>" + esc(i.qty) + "× " + esc(i.name) + "</span></div>"; }).join("") + '<div class="tot"><span>Total</span><span>Bs ' + esc(o.total) + "</span></div></div>";
+    var num = (o.store && o.store.whatsapp) || WA;
+    html += '<a class="btn" target="_blank" rel="noopener" href="https://wa.me/' + esc(num) + "?text=" + encodeURIComponent("Hola Piñata Wey, consulto por mi pedido " + o.code) + '">Preguntar por el pedido ' + esc(o.code) + "</a>";
+    document.getElementById("card").innerHTML = html;
+    if (o.status === "delivered" || o.status === "cancelled") clearInterval(timer);
+  }
+  function load() {
+    if (!/^[0-9a-f-]{36}$/i.test(t) || !CFG.supabaseUrl) return notFound();
+    fetch(CFG.supabaseUrl + "/rest/v1/rpc/track_order", { method: "POST", headers: { "Content-Type": "application/json", apikey: CFG.supabaseKey, Authorization: "Bearer " + CFG.supabaseKey }, body: JSON.stringify({ token: t }) })
+      .then(function (r) { return r.ok ? r.json() : null; }).then(function (o) { if (o && o.code) render(o); else notFound(); }).catch(notFound);
+  }
+  load(); timer = setInterval(load, 15000);
+})();
+</script>
+</body>
+</html>
